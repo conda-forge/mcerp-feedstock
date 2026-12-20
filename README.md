@@ -13,25 +13,10 @@ Development: https://github.com/tisimst/mcerp
 
 Documentation: https://github.com/tisimst/mcerp/tree/master/doc
 
-`mcerp` is a stochastic calculator for [Monte Carlo methods](http://en.wikipedia.org/wiki/Monte_Carlo_method) that uses
-[latin-hypercube sampling](http://en.wikipedia.org/wiki/Latin_hypercube_sampling)
-to perform non-order specific [error propagation](http://en.wikipedia.org/wiki/Propagation_of_uncertainty)
-(or uncertainty analysis).
-
-With this package you can **easily** and **transparently** track the effects
-of uncertainty through mathematical calculations. Advanced mathematical
-functions, similar to those in the standard [`math`](http://docs.python.org/library/math.html)
-module, and statistical functions like those in the [`scipy.stats`](http://docs.scipy.org/doc/scipy/reference/stats.html)
-module, can also be evaluated directly.
-
-If you are familiar with Excel-based risk analysis programs like *@Risk*,
-*Crystal Ball*, *ModelRisk*, etc., this package **will work wonders** for you
-(and probably even be faster!) and give you more modelling flexibility with
-the powerful Python language. This package also *doesn't cost a penny*,
-compared to those commercial packages which cost *thousands of dollars* for a
-single-seat license. Feel free to copy and redistribute this package as much
-as you desire!
-
+`mcerp` is a stochastic calculator for Monte Carlo methods that uses
+latin-hypercube sampling to perform non-order specific error propagation
+(or uncertainty analysis). Plotting support needs matplotlib, which is an
+optional extra upstream and not a run dependency here.
 
 Current build status
 ====================
@@ -146,6 +131,7 @@ mamba repoquery depends mcerp --channel conda-forge
 </details>
 
 
+
 About conda-forge
 =================
 
@@ -160,9 +146,7 @@ for each of the installable packages. Such a repository is known as a *feedstock
 A feedstock is made up of a conda recipe (the instructions on what and how to build
 the package) and the necessary configurations for automatic building using freely
 available continuous integration services. Thanks to the awesome service provided by
-[Azure](https://azure.microsoft.com/en-us/services/devops/), [GitHub](https://github.com/),
-[CircleCI](https://circleci.com/), [AppVeyor](https://www.appveyor.com/),
-[Drone](https://cloud.drone.io/welcome), and [TravisCI](https://travis-ci.com/)
+[Azure](https://azure.microsoft.com/en-us/services/devops/) and [GitHub](https://github.com/)
 it is possible to build and upload installable packages to the
 [conda-forge](https://anaconda.org/conda-forge) [anaconda.org](https://anaconda.org/)
 channel for Linux, Windows and OSX respectively.
